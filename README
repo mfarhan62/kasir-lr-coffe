@@ -1,0 +1,18 @@
+# ☕ Kasir LR Coffe - Takengon
+
+Aplikasi Kasir Warung Kopi Gayo, dibuat dengan PHP + MySQL + Bootstrap.
+
+## Fitur
+- Login Admin
+- Dashboard + Data Barang
+- Tambah / Hapus Barang
+- Transaksi (stok berkurang otomatis)
+- Laporan Omset + Cetak
+
+## Cara Install
+1. Copy folder ini ke `htdocs`
+2. Import `kasir_kopi.sql` ke phpMyAdmin
+3. Buka `localhost/kasir-kopi`
+4. Login: admin / admin123
+
+Dibuat oleh LR Coffe - Takengon, Aceh Tengah
